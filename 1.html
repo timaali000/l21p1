@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <title>Random Numbers and Date</title>
+  </head>
+  <body>
+    <h1>Random Numbers and Dates</h1>
+    <p id="randomSet"></p>
+    <p id="roundedNumber"></p>
+    <p id="currentDate"></p>
+
+    <script>
+      let numbers= [];
+      for (let i = 0; i < 10; i++) {
+        numbers.push(Math.floor(Math.random() * 100));
+      }
+      document.getElementById("randomSet").innerHTML = numbers;
+      document.getElementById("roundedNumber").innerHTML = Math.floor(Math.random() * 100);
+      let date = new Date();
+      document.getElementById("currentDate").innerHTML = date;
+      </script>
+    
+  </body>
+  </html>
+    
+       
+                
